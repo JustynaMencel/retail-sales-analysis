@@ -200,10 +200,16 @@ encouraging customers to purchase additional items.
 Key Project Results
 
 •	Combined sales data from multiple source files into a single dataset using Power Query.
+
 •	Cleaned, transformed, and standardized the data to improve consistency and reliability.
+
 •	Created calculated columns and business metrics using Excel functions such as XLOOKUP and SUMIFS.
+
 •	Built pivot tables to analyze sales distribution, category performance, and sales target attainment.
+
 •	Applied data validation to improve data quality and reduce the risk of inconsistent input values.
+
 •	Developed an interactive management dashboard presenting key KPIs, sales trends, and category-level insights.
+
 •	Generated business insights and recommendations to support data-driven decision-making.
 
